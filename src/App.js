@@ -999,7 +999,7 @@ function App() {
               rel="noopener noreferrer"
               style={{ color: '#0b1c3d', textDecoration: 'underline', fontWeight: '800', fontSize: '1.1rem' }}
             >
-              Marketing Pro
+              BlueSky BrandWorks
             </a>
           </p>
         </div>
