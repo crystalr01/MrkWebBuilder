@@ -10,6 +10,7 @@ import 'aos/dist/aos.css';
 import './App.css';
 import i18n from 'i18next';
 import { initReactI18next, useTranslation } from 'react-i18next';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 // Translation resources
 const resources = {
@@ -1004,7 +1005,7 @@ function App() {
           </p>
         </div>
       </footer>
-
+      <SpeedInsights />
 
 
     </div>
